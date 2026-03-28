@@ -1,0 +1,35 @@
+# Allow all robots to crawl all pages
+User-agent: *
+Allow: /
+Allow: /ceo
+
+# Specific rules for search engines
+User-agent: Googlebot
+Allow: /
+Allow: /ceo
+
+User-agent: Bingbot
+Allow: /
+Allow: /ceo
+
+User-agent: ChatGPT-User
+Allow: /
+Allow: /ceo
+
+User-agent: GPTBot
+Allow: /
+Allow: /ceo
+
+User-agent: Bard
+Allow: /
+Allow: /ceo
+
+# Sitemap
+Sitemap: https://deepernova.com/sitemap.xml
+
+# Disallow private pages
+Disallow: /admin
+Disallow: /.git
+
+# Crawl delay for performance
+Crawl-delay: 1
